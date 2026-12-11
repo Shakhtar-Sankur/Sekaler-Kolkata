@@ -1,0 +1,28 @@
+{
+ "year": 1842,
+ "image": "maps/1842.jpg",
+ "corners": [
+  [
+   88.3929594,
+   22.6019941
+  ],
+  [
+   88.3593117,
+   22.5268264
+  ],
+  [
+   88.2938667,
+   22.5506758
+  ],
+  [
+   88.3275143,
+   22.6258435
+  ]
+ ],
+ "gcps": 8,
+ "rmse_m": 26,
+ "loo_median_m": 35,
+ "m_per_px": 4.7,
+ "rotation_deg": -112.6,
+ "credit": "1842: <i>Calcutta</i>, Society for the Diffusion of Useful Knowledge, London (Chapman &amp; Hall); public domain, via Wikimedia Commons."
+}

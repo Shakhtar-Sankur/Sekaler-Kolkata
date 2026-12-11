@@ -1,0 +1,28 @@
+{
+ "year": 1858,
+ "image": "maps/1858.jpg",
+ "corners": [
+  [
+   88.3963431,
+   22.6136885
+  ],
+  [
+   88.3606785,
+   22.5220784
+  ],
+  [
+   88.3108566,
+   22.5390398
+  ],
+  [
+   88.3465213,
+   22.63065
+  ]
+ ],
+ "gcps": 7,
+ "rmse_m": 6,
+ "loo_median_m": 7,
+ "m_per_px": 5.61,
+ "rotation_deg": -109.9,
+ "credit": "1858: <i>Plan of Calcutta from Actual Survey in the Years 1847\u20131849</i> by Frederick Walter Simms, revised to 1857; public domain, via Wikimedia Commons."
+}

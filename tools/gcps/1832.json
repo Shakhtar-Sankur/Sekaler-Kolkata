@@ -1,0 +1,11 @@
+{"year": 1832, "image": "maps/1832.jpg", "web_image": "maps/1832.jpg",
+ "credit": "1832: <i>Map of the City and Environs of Calcutta</i> by J. B. Tassin, from Major Schalch's map and Captain Prinsep's surveys; public domain (Bibliothèque nationale de France), via Wikimedia Commons.",
+ "points": [
+  {"name": "Lal Dighi (Tank Square)", "px": 1028.75, "py": 750.0, "lat": 22.571952, "lon": 88.349109},
+  {"name": "Government House", "px": 1111.25, "py": 745.0, "lat": 22.567291, "lon": 88.347416},
+  {"name": "St John's Church", "px": 1077.5, "py": 783.75, "lat": 22.569937, "lon": 88.345921},
+  {"name": "Writers' Building", "px": 1000.0, "py": 747.5, "lat": 22.573629, "lon": 88.349646},
+  {"name": "Town Hall", "px": 1111.25, "py": 786.25, "lat": 22.568095, "lon": 88.345044},
+  {"name": "College Square", "px": 903.75, "py": 543.75, "lat": 22.574653, "lon": 88.363905},
+  {"name": "Fort William (centre, from 1858 survey)", "px": 1318.6, "py": 831.4, "lat": 22.557681, "lon": 88.337417}
+ ]}

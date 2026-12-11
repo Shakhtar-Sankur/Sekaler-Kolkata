@@ -1,0 +1,26 @@
+{
+ "year": 1756,
+ "image": "maps/1756.jpg",
+ "corners": [
+  [
+   88.3700894,
+   22.5913528
+  ],
+  [
+   88.3549625,
+   22.5558347
+  ],
+  [
+   88.3350236,
+   22.5631737
+  ],
+  [
+   88.3501505,
+   22.5986917
+  ]
+ ],
+ "gcps": 1,
+ "rmse_m": null,
+ "approximate": true,
+ "credit": "1756: <i>Plan for the Intelligence of the Military Operations at Calcutta, when attacked and taken by Seerajah Dowlet</i>; public domain, via Wikimedia Commons. Placed approximately, from the centre and size of Lal Dighi and the orientation of the 1832 survey; its accuracy cannot be measured."
+}

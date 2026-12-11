@@ -1,0 +1,64 @@
+{
+ "year": 1842,
+ "image": "maps/1842.jpg",
+ "web_image": "maps/1842.jpg",
+ "credit": "1842: <i>Calcutta</i>, Society for the Diffusion of Useful Knowledge, London (Chapman &amp; Hall); public domain, via Wikimedia Commons.",
+ "points": [
+  {
+   "name": "Lal Dighi (Tank Square)",
+   "px": 1011.3,
+   "py": 620.0,
+   "lat": 22.571952,
+   "lon": 88.349109
+  },
+  {
+   "name": "Government House",
+   "px": 1125.0,
+   "py": 611.3,
+   "lat": 22.567291,
+   "lon": 88.347416
+  },
+  {
+   "name": "St John's Church",
+   "px": 1082.0,
+   "py": 661.3,
+   "lat": 22.569937,
+   "lon": 88.345921
+  },
+  {
+   "name": "Writers' Building",
+   "px": 970.0,
+   "py": 621.0,
+   "lat": 22.573629,
+   "lon": 88.349646
+  },
+  {
+   "name": "New Mint (Old Silver Mint)",
+   "px": 710.8,
+   "py": 671.3,
+   "lat": 22.584607,
+   "lon": 88.351655
+  },
+  {
+   "name": "College Square",
+   "px": 835.0,
+   "py": 333.3,
+   "lat": 22.574653,
+   "lon": 88.363905
+  },
+  {
+   "name": "Wellington Square (Subodh Mullick Sq.)",
+   "px": 1101.7,
+   "py": 329.3,
+   "lat": 22.563863,
+   "lon": 88.359691
+  },
+  {
+   "name": "Fort William (centre, from 1858 survey)",
+   "px": 1418.0,
+   "py": 712.0,
+   "lat": 22.557681,
+   "lon": 88.337417
+  }
+ ]
+}

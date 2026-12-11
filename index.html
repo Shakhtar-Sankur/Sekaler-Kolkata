@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sekaler Kolkata · সেকালের কলকাতা</title>
+<meta name="description" content="Sekaler Kolkata (সেকালের কলকাতা): watch Kolkata grow from 1756 to 1912. Public-domain maps of Calcutta laid over today's city, with a time slider.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<style>
+:root { --ink:#2b1d12; --paper:#f6efe3; --accent:#9a3412; --muted:#6b5b4b; --panel:rgba(246,239,227,.95); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#efe6d8; --paper:#1d1712; --accent:#f59e63; --muted:#bba98f; --panel:rgba(29,23,18,.94); } }
+:root[data-theme="dark"] { --ink:#efe6d8; --paper:#1d1712; --accent:#f59e63; --muted:#bba98f; --panel:rgba(29,23,18,.94); }
+html, body { margin:0; height:100%; background:var(--paper); color:var(--ink); font-family: Georgia, "Noto Serif", "Noto Serif Bengali", serif; }
+#map { position:absolute; inset:0; }
+.panel { position:absolute; left:16px; right:16px; bottom:16px; max-width:720px; margin:0 auto; background:var(--panel); border-radius:12px; padding:14px 16px 12px; box-shadow:0 6px 24px rgba(0,0,0,.25); }
+h1 { font-size:20px; margin:0 0 2px; } h1 span { color:var(--accent); } h1 .bn { font-family:"Noto Serif Bengali", serif; font-weight:700; }
+.sub { font-size:13px; color:var(--muted); margin:0 0 10px; }
+.year { font-size:34px; font-weight:bold; color:var(--accent); line-height:1; }
+.row { display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
+input[type=range] { flex:1; min-width:200px; accent-color:var(--accent); }
+.ticks { display:flex; justify-content:space-between; font-size:11px; color:var(--muted); margin:2px 0 6px; }
+.meta { font-size:12px; color:var(--muted); margin-top:6px; }
+.meta a { color:var(--accent); }
+label.op { font-size:12px; color:var(--muted); display:flex; align-items:center; gap:6px; }
+.maplibregl-popup-content { font-family:Georgia,serif; color:#2b1d12; }
+@media (max-width:520px){ .year{font-size:26px} h1{font-size:17px} }
+</style>
+</head>
+<body>
+<div id="map"></div>
+<div class="panel">
+  <h1>Sekaler Kolkata · <span class="bn">সেকালের কলকাতা</span></h1>
+  <p class="sub">Kolkata Time Machine: historical maps of Calcutta laid over today's city. Slide through the years.</p>
+  <div class="row"><div class="year" id="year">Today</div><input id="slider" type="range" min="0" max="0" step="1" value="0" aria-label="Year"></div>
+  <div class="ticks" id="ticks"></div>
+  <div class="row"><label class="op">Old map opacity <input id="opacity" type="range" min="0" max="100" value="85"></label></div>
+  <div class="meta" id="meta">Today's map © OpenStreetMap contributors.</div>
+</div>
+<script>
+const map = new maplibregl.Map({ container: "map", style: "https://tiles.openfreemap.org/styles/positron",
+  center: [88.352, 22.568], zoom: 13.2, attributionControl: { compact: true } });
+map.addControl(new maplibregl.NavigationControl(), "top-right");
+let LAYERS = [], idx = 0;
+const slider = document.getElementById("slider"), yearEl = document.getElementById("year"), meta = document.getElementById("meta"), op = document.getElementById("opacity");
+function yearNum(y){ const m = String(y).match(/\d{4}/); return m ? +m[0] : (String(y).startsWith("before") ? 1700 : 9999); }
+function show(i){
+  idx = i; const L = LAYERS[i];
+  LAYERS.forEach((l, j) => { if (l.id) map.setPaintProperty(l.id, "raster-opacity", j === i ? op.value/100 : 0); });
+  yearEl.textContent = L.label;
+  meta.innerHTML = !L.credit ? "Today's map © OpenStreetMap contributors."
+    : L.approximate ? `${L.credit} Today's map © OpenStreetMap contributors.`
+    : `${L.credit} Fitted to today's streets with ${L.gcps} landmarks; typical error ${L.rmse_m} m. Today's map © OpenStreetMap contributors.`;
+  const y = L.year || 9999;
+  map.setFilter("landmarks", ["<=", ["get", "y"], y]);
+  map.setFilter("landmark-labels", ["<=", ["get", "y"], y]);
+}
+map.on("load", async () => {
+  const maps = await (await fetch("data/maps.json")).json();
+  maps.forEach(m => {
+    const id = "map-" + m.year;
+    map.addSource(id, { type: "image", url: m.image, coordinates: m.corners });
+    map.addLayer({ id, type: "raster", source: id, paint: { "raster-opacity": 0, "raster-fade-duration": 300 } });
+    LAYERS.push({ id, year: m.year, label: String(m.year), credit: m.credit, gcps: m.gcps, rmse_m: m.rmse_m, approximate: m.approximate });
+  });
+  LAYERS.push({ id: null, year: 9999, label: "Today" });
+  const lm = await (await fetch("data/landmarks.geojson")).json();
+  lm.features.forEach(f => f.properties.y = yearNum(f.properties.year));
+  map.addSource("lm", { type: "geojson", data: lm });
+  map.addLayer({ id: "landmarks", type: "circle", source: "lm", paint: { "circle-radius": 6, "circle-color": "#9a3412", "circle-stroke-color": "#fff", "circle-stroke-width": 2 } });
+  map.addLayer({ id: "landmark-labels", type: "symbol", source: "lm", layout: { "text-field": ["get", "name"], "text-size": 11, "text-offset": [0, 1.2], "text-anchor": "top", "text-font": ["Noto Sans Regular"] }, paint: { "text-color": "#5a2a0e", "text-halo-color": "#fff", "text-halo-width": 1.5 } });
+  map.on("click", "landmarks", e => { const p = e.features[0].properties;
+    new maplibregl.Popup().setLngLat(e.lngLat).setHTML(`<b>${p.name}</b><br>${p.year}<br><small>${p.note}</small>`).addTo(map); });
+  map.on("mouseenter", "landmarks", () => map.getCanvas().style.cursor = "pointer");
+  map.on("mouseleave", "landmarks", () => map.getCanvas().style.cursor = "");
+  slider.max = LAYERS.length - 1;
+  document.getElementById("ticks").innerHTML = LAYERS.map(l => `<span>${l.label}</span>`).join("");
+  slider.value = 0; show(0);
+});
+slider.addEventListener("input", () => show(+slider.value));
+op.addEventListener("input", () => show(idx));
+</script>
+</body>
+</html>

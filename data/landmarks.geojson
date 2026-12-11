@@ -1,0 +1,365 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.351375,
+     22.579576
+    ]
+   },
+   "properties": {
+    "name": "Armenian Church of Holy Nazareth",
+    "year": "1724",
+    "note": "Oldest surviving church in Kolkata."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.349646,
+     22.573629
+    ]
+   },
+   "properties": {
+    "name": "Writers' Building",
+    "year": "1777",
+    "note": "Built for the East India Company's junior clerks ('writers'); later the seat of the state government."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.345921,
+     22.569937
+    ]
+   },
+   "properties": {
+    "name": "St John's Church",
+    "year": "1787",
+    "note": "The city's first Anglican cathedral; Job Charnock's mausoleum stands in its grounds."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.337417,
+     22.557681
+    ]
+   },
+   "properties": {
+    "name": "Fort William (new fort)",
+    "year": "1781",
+    "note": "The star fort on the Maidan, built after 1757 to replace the old fort by the river."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.347416,
+     22.567291
+    ]
+   },
+   "properties": {
+    "name": "Government House (Lok Bhavan)",
+    "year": "1803",
+    "note": "Seat of the Governors-General; now the Governor's residence."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.351008,
+     22.554924
+    ]
+   },
+   "properties": {
+    "name": "Asiatic Society (old building)",
+    "year": "1808",
+    "note": "Home of the Asiatic Society, founded by William Jones in 1784."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.341949,
+     22.520263
+    ]
+   },
+   "properties": {
+    "name": "Kalighat Kali Temple",
+    "year": "1809",
+    "note": "The present temple; Kalighat itself is far older."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.345044,
+     22.568095
+    ]
+   },
+   "properties": {
+    "name": "Calcutta Town Hall",
+    "year": "1813",
+    "note": "Built by public lottery for the city's gatherings."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.363841,
+     22.575712
+    ]
+   },
+   "properties": {
+    "name": "Hindu School",
+    "year": "1817",
+    "note": "One of the oldest modern schools in Asia, founded with Hindu College."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.349238,
+     22.562872
+    ]
+   },
+   "properties": {
+    "name": "Ochterlony Monument (Shaheed Minar)",
+    "year": "1828",
+    "note": "Renamed Shaheed Minar in 1969 in memory of the martyrs of the freedom movement."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.351655,
+     22.584607
+    ]
+   },
+   "properties": {
+    "name": "Old Silver Mint",
+    "year": "1831",
+    "note": "The Company's mint beside the river."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.360185,
+     22.582148
+    ]
+   },
+   "properties": {
+    "name": "Marble Palace",
+    "year": "1835",
+    "note": "Raja Rajendra Mullick's palace and art collection."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.343336,
+     22.564559
+    ]
+   },
+   "properties": {
+    "name": "Eden Gardens",
+    "year": "1841",
+    "note": "Laid out as a garden; the cricket ground came later."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.345471,
+     22.501756
+    ]
+   },
+   "properties": {
+    "name": "Tipu Sultan Mosque",
+    "year": "1842",
+    "note": "Built by Prince Ghulam Muhammad, son of Tipu Sultan."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.34651,
+     22.544254
+    ]
+   },
+   "properties": {
+    "name": "St Paul's Cathedral",
+    "year": "1847",
+    "note": "The Anglican cathedral on the Maidan."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.367974,
+     22.588621
+    ]
+   },
+   "properties": {
+    "name": "Bethune School",
+    "year": "1849",
+    "note": "One of the first schools for girls in India."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.347753,
+     22.572958
+    ]
+   },
+   "properties": {
+    "name": "General Post Office",
+    "year": "1868",
+    "note": "Built on part of the site of the old Fort William of 1696–1756."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.371922,
+     22.56816
+    ]
+   },
+   "properties": {
+    "name": "Sealdah Station",
+    "year": "1869",
+    "note": "Railway terminus for eastern Bengal."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.350961,
+     22.557619
+    ]
+   },
+   "properties": {
+    "name": "Indian Museum",
+    "year": "1875",
+    "note": "Its present building; the museum was founded in 1814, the oldest in India."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.342643,
+     22.54508
+    ]
+   },
+   "properties": {
+    "name": "Victoria Memorial",
+    "year": "1921",
+    "note": "Marble memorial hall on the Maidan."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.356127,
+     22.577597
+    ]
+   },
+   "properties": {
+    "name": "Nakhoda Mosque",
+    "year": "1926",
+    "note": "The city's principal mosque."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.349109,
+     22.571952
+    ]
+   },
+   "properties": {
+    "name": "Lal Dighi (Tank Square)",
+    "year": "before 1756",
+    "note": "The great tank at the heart of the old British town; Dalhousie Square, now B.B.D. Bagh."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.367146,
+     22.596791
+    ]
+   },
+   "properties": {
+    "name": "Shobhabazar Rajbari",
+    "year": "1757",
+    "note": "Raja Nabakrishna Deb's house, famous for one of the city's oldest family Durga Pujas."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.363905,
+     22.574653
+    ]
+   },
+   "properties": {
+    "name": "College Square",
+    "year": "1817",
+    "note": "The square and tank around which Hindu College and Calcutta University grew."
+   }
+  }
+ ]
+}

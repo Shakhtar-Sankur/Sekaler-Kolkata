@@ -1,0 +1,28 @@
+{
+ "year": 1912,
+ "image": "maps/1912.jpg",
+ "corners": [
+  [
+   88.3082488,
+   22.6366391
+  ],
+  [
+   88.4209191,
+   22.5993947
+  ],
+  [
+   88.3737502,
+   22.4808814
+  ],
+  [
+   88.2610798,
+   22.5181258
+  ]
+ ],
+ "gcps": 8,
+ "rmse_m": 16,
+ "loo_median_m": 17,
+ "m_per_px": 6.36,
+ "rotation_deg": -19.6,
+ "credit": "1912: <i>City of Calcutta</i>, Survey of India; public domain, via Wikimedia Commons."
+}
