@@ -13,7 +13,9 @@
    "properties": {
     "name": "Armenian Church of Holy Nazareth",
     "year": "1724",
-    "note": "Oldest surviving church in Kolkata."
+    "note": "Oldest surviving church in Kolkata.",
+    "name_bn": "আর্মেনীয় গির্জা (হোলি ন্যাজারেথ)",
+    "note_bn": "কলকাতার সবচেয়ে পুরনো টিকে থাকা গির্জা।"
    }
   },
   {
@@ -28,7 +30,9 @@
    "properties": {
     "name": "Writers' Building",
     "year": "1777",
-    "note": "Built for the East India Company's junior clerks ('writers'); later the seat of the state government."
+    "note": "Built for the East India Company's junior clerks ('writers'); later the seat of the state government.",
+    "name_bn": "রাইটার্স বিল্ডিং",
+    "note_bn": "ইস্ট ইন্ডিয়া কোম্পানির জুনিয়র কেরানিদের ('রাইটার') জন্য তৈরি; পরে রাজ্য সরকারের সদর দফতর।"
    }
   },
   {
@@ -43,7 +47,9 @@
    "properties": {
     "name": "St John's Church",
     "year": "1787",
-    "note": "The city's first Anglican cathedral; Job Charnock's mausoleum stands in its grounds."
+    "note": "The city's first Anglican cathedral; Job Charnock's mausoleum stands in its grounds.",
+    "name_bn": "সেন্ট জনস চার্চ",
+    "note_bn": "শহরের প্রথম অ্যাংলিকান ক্যাথিড্রাল; এর প্রাঙ্গণে জব চার্নকের সমাধিসৌধ।"
    }
   },
   {
@@ -58,7 +64,9 @@
    "properties": {
     "name": "Fort William (new fort)",
     "year": "1781",
-    "note": "The star fort on the Maidan, built after 1757 to replace the old fort by the river."
+    "note": "The star fort on the Maidan, built after 1757 to replace the old fort by the river.",
+    "name_bn": "ফোর্ট উইলিয়াম (নতুন দুর্গ)",
+    "note_bn": "ময়দানের তারার মতো আকারের দুর্গ, ১৭৫৭-র পরে নদীর ধারের পুরনো দুর্গের বদলে তৈরি।"
    }
   },
   {
@@ -73,7 +81,9 @@
    "properties": {
     "name": "Government House (Lok Bhavan)",
     "year": "1803",
-    "note": "Seat of the Governors-General; now the Governor's residence."
+    "note": "Seat of the Governors-General; now the Governor's residence.",
+    "name_bn": "লোক ভবন (গভর্নমেন্ট হাউস)",
+    "note_bn": "গভর্নর-জেনারেলদের বাসভবন; এখন রাজ্যপালের বাসভবন।"
    }
   },
   {
@@ -88,7 +98,9 @@
    "properties": {
     "name": "Asiatic Society (old building)",
     "year": "1808",
-    "note": "Home of the Asiatic Society, founded by William Jones in 1784."
+    "note": "Home of the Asiatic Society, founded by William Jones in 1784.",
+    "name_bn": "এশিয়াটিক সোসাইটি (পুরনো ভবন)",
+    "note_bn": "১৭৮৪ সালে উইলিয়াম জোন্সের প্রতিষ্ঠিত এশিয়াটিক সোসাইটির ভবন।"
    }
   },
   {
@@ -103,7 +115,9 @@
    "properties": {
     "name": "Kalighat Kali Temple",
     "year": "1809",
-    "note": "The present temple; Kalighat itself is far older."
+    "note": "The present temple; Kalighat itself is far older.",
+    "name_bn": "কালীঘাট কালী মন্দির",
+    "note_bn": "বর্তমান মন্দির; কালীঘাট নিজে এর চেয়ে অনেক পুরনো।"
    }
   },
   {
@@ -118,7 +132,9 @@
    "properties": {
     "name": "Calcutta Town Hall",
     "year": "1813",
-    "note": "Built by public lottery for the city's gatherings."
+    "note": "Built by public lottery for the city's gatherings.",
+    "name_bn": "টাউন হল",
+    "note_bn": "শহরের সভা-সমাবেশের জন্য লটারির টাকায় তৈরি।"
    }
   },
   {
@@ -133,7 +149,9 @@
    "properties": {
     "name": "Hindu School",
     "year": "1817",
-    "note": "One of the oldest modern schools in Asia, founded with Hindu College."
+    "note": "One of the oldest modern schools in Asia, founded with Hindu College.",
+    "name_bn": "হিন্দু স্কুল",
+    "note_bn": "এশিয়ার প্রাচীনতম আধুনিক স্কুলগুলির একটি, হিন্দু কলেজের সঙ্গে প্রতিষ্ঠিত।"
    }
   },
   {
@@ -148,7 +166,9 @@
    "properties": {
     "name": "Ochterlony Monument (Shaheed Minar)",
     "year": "1828",
-    "note": "Renamed Shaheed Minar in 1969 in memory of the martyrs of the freedom movement."
+    "note": "Renamed Shaheed Minar in 1969 in memory of the martyrs of the freedom movement.",
+    "name_bn": "শহীদ মিনার (অক্টারলোনি মনুমেন্ট)",
+    "note_bn": "১৯৬৯ সালে স্বাধীনতা আন্দোলনের শহীদদের স্মরণে নাম বদলে শহীদ মিনার।"
    }
   },
   {
@@ -163,7 +183,9 @@
    "properties": {
     "name": "Old Silver Mint",
     "year": "1831",
-    "note": "The Company's mint beside the river."
+    "note": "The Company's mint beside the river.",
+    "name_bn": "পুরনো টাঁকশাল",
+    "note_bn": "নদীর ধারে কোম্পানির টাঁকশাল।"
    }
   },
   {
@@ -178,7 +200,9 @@
    "properties": {
     "name": "Marble Palace",
     "year": "1835",
-    "note": "Raja Rajendra Mullick's palace and art collection."
+    "note": "Raja Rajendra Mullick's palace and art collection.",
+    "name_bn": "মার্বেল প্যালেস",
+    "note_bn": "রাজা রাজেন্দ্র মল্লিকের প্রাসাদ ও শিল্পসংগ্রহ।"
    }
   },
   {
@@ -193,7 +217,9 @@
    "properties": {
     "name": "Eden Gardens",
     "year": "1841",
-    "note": "Laid out as a garden; the cricket ground came later."
+    "note": "Laid out as a garden; the cricket ground came later.",
+    "name_bn": "ইডেন গার্ডেন্স",
+    "note_bn": "প্রথমে বাগান হিসেবে তৈরি; ক্রিকেট মাঠ হয়েছে পরে।"
    }
   },
   {
@@ -208,7 +234,9 @@
    "properties": {
     "name": "Tipu Sultan Mosque",
     "year": "1842",
-    "note": "Built by Prince Ghulam Muhammad, son of Tipu Sultan."
+    "note": "Built by Prince Ghulam Muhammad, son of Tipu Sultan.",
+    "name_bn": "টিপু সুলতান মসজিদ",
+    "note_bn": "টিপু সুলতানের ছেলে প্রিন্স গোলাম মহম্মদের তৈরি।"
    }
   },
   {
@@ -223,7 +251,9 @@
    "properties": {
     "name": "St Paul's Cathedral",
     "year": "1847",
-    "note": "The Anglican cathedral on the Maidan."
+    "note": "The Anglican cathedral on the Maidan.",
+    "name_bn": "সেন্ট পলস ক্যাথিড্রাল",
+    "note_bn": "ময়দানের অ্যাংলিকান ক্যাথিড্রাল।"
    }
   },
   {
@@ -238,7 +268,9 @@
    "properties": {
     "name": "Bethune School",
     "year": "1849",
-    "note": "One of the first schools for girls in India."
+    "note": "One of the first schools for girls in India.",
+    "name_bn": "বেথুন স্কুল",
+    "note_bn": "ভারতে মেয়েদের প্রথম দিকের স্কুলগুলির একটি।"
    }
   },
   {
@@ -253,7 +285,9 @@
    "properties": {
     "name": "General Post Office",
     "year": "1868",
-    "note": "Built on part of the site of the old Fort William of 1696–1756."
+    "note": "Built on part of the site of the old Fort William of 1696–1756.",
+    "name_bn": "জেনারেল পোস্ট অফিস (জিপিও)",
+    "note_bn": "১৬৯৬–১৭৫৬ সালের পুরনো ফোর্ট উইলিয়ামের জায়গার একাংশে তৈরি।"
    }
   },
   {
@@ -268,7 +302,9 @@
    "properties": {
     "name": "Sealdah Station",
     "year": "1869",
-    "note": "Railway terminus for eastern Bengal."
+    "note": "Railway terminus for eastern Bengal.",
+    "name_bn": "শিয়ালদহ স্টেশন",
+    "note_bn": "পূর্ববঙ্গের রেলপথের প্রান্তিক স্টেশন।"
    }
   },
   {
@@ -283,7 +319,9 @@
    "properties": {
     "name": "Indian Museum",
     "year": "1875",
-    "note": "Its present building; the museum was founded in 1814, the oldest in India."
+    "note": "Its present building; the museum was founded in 1814, the oldest in India.",
+    "name_bn": "ভারতীয় জাদুঘর",
+    "note_bn": "বর্তমান ভবন; জাদুঘরটি ১৮১৪ সালে প্রতিষ্ঠিত, ভারতের প্রাচীনতম।"
    }
   },
   {
@@ -298,7 +336,9 @@
    "properties": {
     "name": "Victoria Memorial",
     "year": "1921",
-    "note": "Marble memorial hall on the Maidan."
+    "note": "Marble memorial hall on the Maidan.",
+    "name_bn": "ভিক্টোরিয়া মেমোরিয়াল",
+    "note_bn": "ময়দানের শ্বেতপাথরের স্মৃতিসৌধ।"
    }
   },
   {
@@ -313,7 +353,9 @@
    "properties": {
     "name": "Nakhoda Mosque",
     "year": "1926",
-    "note": "The city's principal mosque."
+    "note": "The city's principal mosque.",
+    "name_bn": "নাখোদা মসজিদ",
+    "note_bn": "শহরের প্রধান মসজিদ।"
    }
   },
   {
@@ -328,7 +370,9 @@
    "properties": {
     "name": "Lal Dighi (Tank Square)",
     "year": "before 1756",
-    "note": "The great tank at the heart of the old British town; Dalhousie Square, now B.B.D. Bagh."
+    "note": "The great tank at the heart of the old British town; Dalhousie Square, now B.B.D. Bagh.",
+    "name_bn": "লালদিঘি",
+    "note_bn": "পুরনো ব্রিটিশ শহরের কেন্দ্রের বড় দিঘি; ডালহৌসি স্কোয়ার, এখন বিনয়-বাদল-দীনেশ বাগ।"
    }
   },
   {
@@ -343,7 +387,9 @@
    "properties": {
     "name": "Shobhabazar Rajbari",
     "year": "1757",
-    "note": "Raja Nabakrishna Deb's house, famous for one of the city's oldest family Durga Pujas."
+    "note": "Raja Nabakrishna Deb's house, famous for one of the city's oldest family Durga Pujas.",
+    "name_bn": "শোভাবাজার রাজবাড়ি",
+    "note_bn": "রাজা নবকৃষ্ণ দেবের বাড়ি, শহরের প্রাচীনতম পারিবারিক দুর্গাপুজোগুলির একটির জন্য বিখ্যাত।"
    }
   },
   {
@@ -358,7 +404,9 @@
    "properties": {
     "name": "College Square",
     "year": "1817",
-    "note": "The square and tank around which Hindu College and Calcutta University grew."
+    "note": "The square and tank around which Hindu College and Calcutta University grew.",
+    "name_bn": "কলেজ স্কোয়ার (গোলদিঘি)",
+    "note_bn": "যে দিঘি ও চত্বর ঘিরে হিন্দু কলেজ ও কলকাতা বিশ্ববিদ্যালয় গড়ে উঠেছে।"
    }
   }
  ]

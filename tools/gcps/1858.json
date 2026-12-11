@@ -1,11 +1,58 @@
-{"year": 1858, "image": "maps/1858.jpg", "web_image": "maps/1858.jpg",
+{
+ "year": 1858,
+ "image": "maps/1858.jpg",
+ "web_image": "maps/1858.jpg",
  "credit": "1858: <i>Plan of Calcutta from Actual Survey in the Years 1847–1849</i> by Frederick Walter Simms, revised to 1857; public domain, via Wikimedia Commons.",
  "points": [
-  {"name": "Lal Dighi (Tank Square)", "px": 1070.5, "py": 532.7, "lat": 22.571952, "lon": 88.349109},
-  {"name": "Government House", "px": 1167.0, "py": 533.0, "lat": 22.567291, "lon": 88.347416},
-  {"name": "St John's Church", "px": 1126.3, "py": 576.3, "lat": 22.569937, "lon": 88.345921},
-  {"name": "Town Hall", "px": 1167.5, "py": 580.0, "lat": 22.568095, "lon": 88.345044},
-  {"name": "Old Silver Mint", "px": 819.6, "py": 576.7, "lat": 22.584607, "lon": 88.351655},
-  {"name": "College Square", "px": 926.7, "py": 297.8, "lat": 22.574653, "lon": 88.363905},
-  {"name": "St Paul's Cathedral", "px": 1598.8, "py": 393.8, "lat": 22.544254, "lon": 88.34651}
- ]}
+  {
+   "name": "Lal Dighi (Tank Square)",
+   "px": 1070.5,
+   "py": 532.7,
+   "lat": 22.571952,
+   "lon": 88.349109
+  },
+  {
+   "name": "Government House",
+   "px": 1167.0,
+   "py": 533.0,
+   "lat": 22.567291,
+   "lon": 88.347416
+  },
+  {
+   "name": "St John's Church",
+   "px": 1126.3,
+   "py": 576.3,
+   "lat": 22.569937,
+   "lon": 88.345921
+  },
+  {
+   "name": "Town Hall",
+   "px": 1167.5,
+   "py": 580.0,
+   "lat": 22.568095,
+   "lon": 88.345044
+  },
+  {
+   "name": "Old Silver Mint",
+   "px": 819.6,
+   "py": 576.7,
+   "lat": 22.584607,
+   "lon": 88.351655
+  },
+  {
+   "name": "College Square",
+   "px": 926.7,
+   "py": 297.8,
+   "lat": 22.574653,
+   "lon": 88.363905
+  },
+  {
+   "name": "St Paul's Cathedral",
+   "px": 1598.8,
+   "py": 393.8,
+   "lat": 22.544254,
+   "lon": 88.34651
+  }
+ ],
+ "credit_bn": "১৮৫৮: ফ্রেডেরিক ওয়াল্টার সিমসের ১৮৪৭–১৮৪৯ সালের জরিপে আঁকা কলকাতার নকশা, ১৮৫৭ পর্যন্ত সংশোধিত; পাবলিক ডোমেন, উইকিমিডিয়া কমন্স থেকে।"
+}

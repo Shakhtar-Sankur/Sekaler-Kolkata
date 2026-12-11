@@ -1,12 +1,65 @@
-{"year": 1912, "image": "maps/1912.jpg", "web_image": "maps/1912.jpg",
+{
+ "year": 1912,
+ "image": "maps/1912.jpg",
+ "web_image": "maps/1912.jpg",
  "credit": "1912: <i>City of Calcutta</i>, Survey of India; public domain, via Wikimedia Commons.",
  "points": [
-  {"name": "Lal Dighi (Dalhousie Square tank)", "px": 1000.6, "py": 842.9, "lat": 22.571952, "lon": 88.349109},
-  {"name": "Government House", "px": 1005.1, "py": 928.6, "lat": 22.567291, "lon": 88.347416},
-  {"name": "St Paul's Cathedral", "px": 1130.9, "py": 1313.6, "lat": 22.544254, "lon": 88.34651},
-  {"name": "Asiatic Society", "px": 1134.1, "py": 1113.6, "lat": 22.554924, "lon": 88.351008},
-  {"name": "College Square", "px": 1213.1, "py": 715.0, "lat": 22.574653, "lon": 88.363905},
-  {"name": "Sealdah Station", "px": 1366.9, "py": 784.2, "lat": 22.56816, "lon": 88.371922},
-  {"name": "Fort William (centre, from 1858 survey)", "px": 912.3, "py": 1143.5, "lat": 22.557681, "lon": 88.337417},
-  {"name": "Old Silver Mint", "px": 966.3, "py": 622.5, "lat": 22.584607, "lon": 88.351655}
- ]}
+  {
+   "name": "Lal Dighi (Dalhousie Square tank)",
+   "px": 1000.6,
+   "py": 842.9,
+   "lat": 22.571952,
+   "lon": 88.349109
+  },
+  {
+   "name": "Government House",
+   "px": 1005.1,
+   "py": 928.6,
+   "lat": 22.567291,
+   "lon": 88.347416
+  },
+  {
+   "name": "St Paul's Cathedral",
+   "px": 1130.9,
+   "py": 1313.6,
+   "lat": 22.544254,
+   "lon": 88.34651
+  },
+  {
+   "name": "Asiatic Society",
+   "px": 1134.1,
+   "py": 1113.6,
+   "lat": 22.554924,
+   "lon": 88.351008
+  },
+  {
+   "name": "College Square",
+   "px": 1213.1,
+   "py": 715.0,
+   "lat": 22.574653,
+   "lon": 88.363905
+  },
+  {
+   "name": "Sealdah Station",
+   "px": 1366.9,
+   "py": 784.2,
+   "lat": 22.56816,
+   "lon": 88.371922
+  },
+  {
+   "name": "Fort William (centre, from 1858 survey)",
+   "px": 912.3,
+   "py": 1143.5,
+   "lat": 22.557681,
+   "lon": 88.337417
+  },
+  {
+   "name": "Old Silver Mint",
+   "px": 966.3,
+   "py": 622.5,
+   "lat": 22.584607,
+   "lon": 88.351655
+  }
+ ],
+ "credit_bn": "১৯১২: সার্ভে অফ ইন্ডিয়ার কলকাতা শহরের মানচিত্র; পাবলিক ডোমেন, উইকিমিডিয়া কমন্স থেকে।"
+}

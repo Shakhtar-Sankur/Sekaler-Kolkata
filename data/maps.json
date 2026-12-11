@@ -23,7 +23,8 @@
   "gcps": 1,
   "rmse_m": null,
   "approximate": true,
-  "credit": "1756: <i>Plan for the Intelligence of the Military Operations at Calcutta, when attacked and taken by Seerajah Dowlet</i>; public domain, via Wikimedia Commons. Placed approximately, from the centre and size of Lal Dighi and the orientation of the 1832 survey; its accuracy cannot be measured."
+  "credit": "1756: <i>Plan for the Intelligence of the Military Operations at Calcutta, when attacked and taken by Seerajah Dowlet</i>; public domain, via Wikimedia Commons. Placed approximately, from the centre and size of Lal Dighi and the orientation of the 1832 survey; its accuracy cannot be measured.",
+  "credit_bn": "১৭৫৬: সিরাজউদ্দৌলার কলকাতা আক্রমণের সময়ের সামরিক নকশা (জন কল ও জে. চিভার্স); পাবলিক ডোমেন, উইকিমিডিয়া কমন্স থেকে। লালদিঘির কেন্দ্র ও মাপ এবং ১৮৩২-এর জরিপের দিক দেখে আনুমানিকভাবে বসানো; এর নির্ভুলতা মাপা যায় না।"
  },
  {
   "year": 1832,
@@ -49,6 +50,7 @@
   "gcps": 7,
   "rmse_m": 11,
   "loo_median_m": 14,
+  "credit_bn": "১৮৩২: জে. বি. ট্যাসিনের কলকাতা ও আশপাশের মানচিত্র, মেজর শাল্‌খের মানচিত্র ও ক্যাপ্টেন প্রিন্সেপের জরিপ থেকে; পাবলিক ডোমেন (ফ্রান্সের জাতীয় গ্রন্থাগার), উইকিমিডিয়া কমন্স থেকে।",
   "m_per_px": 6.47,
   "rotation_deg": -111.6,
   "credit": "1832: <i>Map of the City and Environs of Calcutta</i> by J. B. Tassin, from Major Schalch's map and Captain Prinsep's surveys; public domain (Bibliothèque nationale de France), via Wikimedia Commons."
@@ -77,6 +79,7 @@
   "gcps": 8,
   "rmse_m": 26,
   "loo_median_m": 35,
+  "credit_bn": "১৮৪২: লন্ডনের সোসাইটি ফর দ্য ডিফিউশন অফ ইউজফুল নলেজের কলকাতার মানচিত্র; পাবলিক ডোমেন, উইকিমিডিয়া কমন্স থেকে।",
   "m_per_px": 4.7,
   "rotation_deg": -112.6,
   "credit": "1842: <i>Calcutta</i>, Society for the Diffusion of Useful Knowledge, London (Chapman &amp; Hall); public domain, via Wikimedia Commons."
@@ -105,6 +108,7 @@
   "gcps": 7,
   "rmse_m": 6,
   "loo_median_m": 7,
+  "credit_bn": "১৮৫৮: ফ্রেডেরিক ওয়াল্টার সিমসের ১৮৪৭–১৮৪৯ সালের জরিপে আঁকা কলকাতার নকশা, ১৮৫৭ পর্যন্ত সংশোধিত; পাবলিক ডোমেন, উইকিমিডিয়া কমন্স থেকে।",
   "m_per_px": 5.61,
   "rotation_deg": -109.9,
   "credit": "1858: <i>Plan of Calcutta from Actual Survey in the Years 1847–1849</i> by Frederick Walter Simms, revised to 1857; public domain, via Wikimedia Commons."
@@ -133,6 +137,7 @@
   "gcps": 8,
   "rmse_m": 16,
   "loo_median_m": 17,
+  "credit_bn": "১৯১২: সার্ভে অফ ইন্ডিয়ার কলকাতা শহরের মানচিত্র; পাবলিক ডোমেন, উইকিমিডিয়া কমন্স থেকে।",
   "m_per_px": 6.36,
   "rotation_deg": -19.6,
   "credit": "1912: <i>City of Calcutta</i>, Survey of India; public domain, via Wikimedia Commons."

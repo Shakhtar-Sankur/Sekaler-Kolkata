@@ -6,7 +6,7 @@
 <title>Sekaler Kolkata · সেকালের কলকাতা</title>
 <meta name="description" content="Sekaler Kolkata (সেকালের কলকাতা): watch Kolkata grow from 1756 to 1912. Public-domain maps of Calcutta laid over today's city, with a time slider.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@500&family=Noto+Serif+Bengali:wght@400;700&display=swap" rel="stylesheet">
 <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
 <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
 <style>
@@ -25,62 +25,108 @@ input[type=range] { flex:1; min-width:200px; accent-color:var(--accent); }
 .meta { font-size:12px; color:var(--muted); margin-top:6px; }
 .meta a { color:var(--accent); }
 label.op { font-size:12px; color:var(--muted); display:flex; align-items:center; gap:6px; }
-.maplibregl-popup-content { font-family:Georgia,serif; color:#2b1d12; }
+.maplibregl-popup-content { font-family:Georgia,"Noto Serif Bengali",serif; color:#2b1d12; }
+.lm { display:flex; flex-direction:column; align-items:center; cursor:pointer; }
+.lm .dot { width:12px; height:12px; border-radius:50%; background:#9a3412; border:2px solid #fff; box-shadow:0 1px 3px rgba(0,0,0,.35); }
+.lm .lbl { margin-top:2px; max-width:130px; text-align:center; font:11px/1.25 "Noto Sans","Noto Sans Bengali","Noto Serif Bengali",sans-serif; color:#5a2a0e;
+  text-shadow:0 0 2px #fff,0 0 2px #fff,0 0 3px #fff; }
+.top { display:flex; justify-content:space-between; align-items:flex-start; gap:10px; }
+.lang { flex:none; font:13px "Noto Serif Bengali",Georgia,serif; color:var(--accent); background:transparent; border:1px solid var(--accent); border-radius:999px; padding:3px 10px; cursor:pointer; }
+.lang:hover { background:var(--accent); color:var(--paper); }
+[lang="bn"] .sub, [lang="bn"] .meta, [lang="bn"] label.op, [lang="bn"] .ticks, [lang="bn"] .year { font-family:"Noto Serif Bengali",Georgia,serif; }
 @media (max-width:520px){ .year{font-size:26px} h1{font-size:17px} }
 </style>
 </head>
 <body>
 <div id="map"></div>
 <div class="panel">
-  <h1>Sekaler Kolkata · <span class="bn">সেকালের কলকাতা</span></h1>
-  <p class="sub">Kolkata Time Machine: historical maps of Calcutta laid over today's city. Slide through the years.</p>
-  <div class="row"><div class="year" id="year">Today</div><input id="slider" type="range" min="0" max="0" step="1" value="0" aria-label="Year"></div>
+  <div class="top"><h1>Sekaler Kolkata · <span class="bn">সেকালের কলকাতা</span></h1><button class="lang" id="lang" type="button">বাংলা</button></div>
+  <p class="sub" id="sub"></p>
+  <div class="row"><div class="year" id="year"></div><input id="slider" type="range" min="0" max="0" step="1" value="0" aria-label="Year"></div>
   <div class="ticks" id="ticks"></div>
-  <div class="row"><label class="op">Old map opacity <input id="opacity" type="range" min="0" max="100" value="85"></label></div>
-  <div class="meta" id="meta">Today's map © OpenStreetMap contributors.</div>
+  <div class="row"><label class="op"><span id="oplabel"></span> <input id="opacity" type="range" min="0" max="100" value="85"></label></div>
+  <div class="meta" id="meta"></div>
 </div>
 <script>
+const T = {
+  en: { sub: "Kolkata Time Machine: historical maps of Calcutta laid over today's city. Slide through the years.",
+        op: "Old map opacity", today: "Today", osm: "Today's map © OpenStreetMap contributors.", btn: "বাংলা",
+        fit: (n, e) => `Fitted to today's streets with ${n} landmarks; typical error ${e} m.` },
+  bn: { sub: "কলকাতার টাইম মেশিন: আজকের শহরের ওপর সেকালের কলকাতার মানচিত্র। স্লাইডার সরিয়ে বছরগুলো ঘুরে দেখুন।",
+        op: "পুরনো মানচিত্রের গাঢ়ত্ব", today: "আজ", osm: "আজকের মানচিত্র © ওপেনস্ট্রিটম্যাপ অবদানকারীরা।", btn: "English",
+        fit: (n, e) => `আজকের রাস্তার সঙ্গে ${bnNum(n)}টি চিহ্ন মিলিয়ে বসানো; সাধারণ ত্রুটি ${bnNum(e)} মিটার।` }
+};
+function bnNum(x){ return String(x).replace(/\d/g, d => "০১২৩৪৫৬৭৮৯"[d]); }
+function yearText(y){ return lang === "bn" ? bnNum(String(y).replace(/^before (\d+)$/, "$1-র আগে")) : String(y); }
+let lang = "en";
+try { lang = localStorage.getItem("sk-lang") || ((navigator.language || "").startsWith("bn") ? "bn" : "en"); } catch (e) {}
+
 const map = new maplibregl.Map({ container: "map", style: "https://tiles.openfreemap.org/styles/positron",
   center: [88.352, 22.568], zoom: 13.2, attributionControl: { compact: true } });
 map.addControl(new maplibregl.NavigationControl(), "top-right");
-let LAYERS = [], idx = 0;
-const slider = document.getElementById("slider"), yearEl = document.getElementById("year"), meta = document.getElementById("meta"), op = document.getElementById("opacity");
-function yearNum(y){ const m = String(y).match(/\d{4}/); return m ? +m[0] : (String(y).startsWith("before") ? 1700 : 9999); }
+let LAYERS = [], MARKERS = [], idx = 0;
+const $ = id => document.getElementById(id);
+const slider = $("slider"), yearEl = $("year"), meta = $("meta"), op = $("opacity");
+function yearNum(y){ const m = String(y).match(/\d{4}/); return m ? +m[0] : 9999; }
+function esc(t){ return String(t).replace(/[&<>"]/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c])); }
+
 function show(i){
-  idx = i; const L = LAYERS[i];
+  idx = i; const L = LAYERS[i], t = T[lang];
   LAYERS.forEach((l, j) => { if (l.id) map.setPaintProperty(l.id, "raster-opacity", j === i ? op.value/100 : 0); });
-  yearEl.textContent = L.label;
-  meta.innerHTML = !L.credit ? "Today's map © OpenStreetMap contributors."
-    : L.approximate ? `${L.credit} Today's map © OpenStreetMap contributors.`
-    : `${L.credit} Fitted to today's streets with ${L.gcps} landmarks; typical error ${L.rmse_m} m. Today's map © OpenStreetMap contributors.`;
-  const y = L.year || 9999;
-  map.setFilter("landmarks", ["<=", ["get", "y"], y]);
-  map.setFilter("landmark-labels", ["<=", ["get", "y"], y]);
+  yearEl.textContent = L.id ? yearText(L.year) : t.today;
+  const credit = lang === "bn" && L.credit_bn ? L.credit_bn : L.credit;
+  meta.innerHTML = !L.id ? t.osm : L.approximate ? `${credit} ${t.osm}` : `${credit} ${t.fit(L.gcps, L.rmse_m)} ${t.osm}`;
+  const y = L.id ? L.year : 9999;
+  MARKERS.forEach(m => { m.el.style.display = m.y <= y ? "" : "none"; });
+  declutter();
 }
+// Hide a label (keep its dot) when it would overlap a label already shown, as map labels do.
+function declutter(){
+  const vis = MARKERS.filter(m => m.el.style.display !== "none");
+  const placed = vis.map(m => m.el.querySelector(".dot").getBoundingClientRect());   // every dot first
+  const pad = 2;
+  vis.forEach(m => { const lbl = m.el.querySelector(".lbl"); lbl.style.visibility = "";
+    const r = lbl.getBoundingClientRect();
+    const hit = placed.some(q => r.left - pad < q.right && r.right + pad > q.left && r.top - pad < q.bottom && r.bottom + pad > q.top);
+    if (hit) lbl.style.visibility = "hidden"; else placed.push(r); });
+}
+
+function setLang(l){
+  lang = l; document.documentElement.lang = l; const t = T[l];
+  try { localStorage.setItem("sk-lang", l); } catch (e) {}
+  $("sub").textContent = t.sub; $("oplabel").textContent = t.op; $("lang").textContent = t.btn;
+  $("ticks").innerHTML = LAYERS.map(L => `<span>${L.id ? yearText(L.year) : t.today}</span>`).join("");
+  MARKERS.forEach(m => { const p = m.p;
+    m.el.querySelector(".lbl").textContent = l === "bn" ? p.name_bn : p.name;
+    m.popup.setHTML(`<b>${esc(l === "bn" ? p.name_bn : p.name)}</b><br>${esc(yearText(p.year))}<br><small>${esc(l === "bn" ? p.note_bn : p.note)}</small>`); });
+  if (LAYERS.length) show(idx);
+}
+$("lang").addEventListener("click", () => setLang(lang === "bn" ? "en" : "bn"));
+
 map.on("load", async () => {
   const maps = await (await fetch("data/maps.json")).json();
   maps.forEach(m => {
     const id = "map-" + m.year;
     map.addSource(id, { type: "image", url: m.image, coordinates: m.corners });
     map.addLayer({ id, type: "raster", source: id, paint: { "raster-opacity": 0, "raster-fade-duration": 300 } });
-    LAYERS.push({ id, year: m.year, label: String(m.year), credit: m.credit, gcps: m.gcps, rmse_m: m.rmse_m, approximate: m.approximate });
+    LAYERS.push(Object.assign({ id }, m));
   });
-  LAYERS.push({ id: null, year: 9999, label: "Today" });
+  LAYERS.push({ id: null });
   const lm = await (await fetch("data/landmarks.geojson")).json();
-  lm.features.forEach(f => f.properties.y = yearNum(f.properties.year));
-  map.addSource("lm", { type: "geojson", data: lm });
-  map.addLayer({ id: "landmarks", type: "circle", source: "lm", paint: { "circle-radius": 6, "circle-color": "#9a3412", "circle-stroke-color": "#fff", "circle-stroke-width": 2 } });
-  map.addLayer({ id: "landmark-labels", type: "symbol", source: "lm", layout: { "text-field": ["get", "name"], "text-size": 11, "text-offset": [0, 1.2], "text-anchor": "top", "text-font": ["Noto Sans Regular"] }, paint: { "text-color": "#5a2a0e", "text-halo-color": "#fff", "text-halo-width": 1.5 } });
-  map.on("click", "landmarks", e => { const p = e.features[0].properties;
-    new maplibregl.Popup().setLngLat(e.lngLat).setHTML(`<b>${p.name}</b><br>${p.year}<br><small>${p.note}</small>`).addTo(map); });
-  map.on("mouseenter", "landmarks", () => map.getCanvas().style.cursor = "pointer");
-  map.on("mouseleave", "landmarks", () => map.getCanvas().style.cursor = "");
-  slider.max = LAYERS.length - 1;
-  document.getElementById("ticks").innerHTML = LAYERS.map(l => `<span>${l.label}</span>`).join("");
-  slider.value = 0; show(0);
+  lm.features.forEach(f => {
+    const p = f.properties, el = document.createElement("div");
+    el.className = "lm"; el.innerHTML = '<div class="dot"></div><div class="lbl"></div>';
+    const popup = new maplibregl.Popup({ offset: 10 });
+    new maplibregl.Marker({ element: el, anchor: "top", offset: [0, -7] }).setLngLat(f.geometry.coordinates).setPopup(popup).addTo(map);
+    MARKERS.push({ el, p, popup, y: yearNum(p.year) });
+  });
+  slider.max = LAYERS.length - 1; slider.value = 0;
+  setLang(lang); show(0);
 });
 slider.addEventListener("input", () => show(+slider.value));
+map.on("moveend", declutter);
 op.addEventListener("input", () => show(idx));
+setLang(lang);
 </script>
 </body>
 </html>

@@ -21,6 +21,6 @@ for i in range(len(P)):
     loo.append(float(np.hypot(P[i] @ a - E[i], P[i] @ b - N[i])))
 for p, r, l in zip(g["points"], res, loo): print(f"  {p['name'][:34]:36} fit {r:6.1f} m   left-out {l:6.1f} m")
 out = {"year": g["year"], "image": g["web_image"], "corners": corners, "gcps": len(P), "rmse_m": int(round(float(np.sqrt((res**2).mean())))),
-       "loo_median_m": int(round(float(np.median(loo)))), "m_per_px": round(scale, 2), "rotation_deg": round(rot, 1), "credit": g["credit"]}
+       "loo_median_m": int(round(float(np.median(loo)))), "credit_bn": g.get("credit_bn", ""), "m_per_px": round(scale, 2), "rotation_deg": round(rot, 1), "credit": g["credit"]}
 print(json.dumps({k: out[k] for k in ("year", "gcps", "rmse_m", "loo_median_m", "m_per_px", "rotation_deg")}))
 json.dump(out, open(sys.argv[1].replace(".json", ".fit.json"), "w"), indent=1)

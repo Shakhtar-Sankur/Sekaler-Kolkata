@@ -1,5 +1,9 @@
 # Sekaler Kolkata · সেকালের কলকাতা
 
+> সেকালের কলকাতা: ১৭৫৬ থেকে ১৯১২ পর্যন্ত কলকাতার পুরনো মানচিত্র আজকের শহরের ওপর বসানো। স্লাইডার সরিয়ে দেখুন শহর কীভাবে বেড়ে উঠেছে। পাতাটি বাংলা ও ইংরেজি দুই ভাষাতেই দেখা যায়। কলকাতা, পশ্চিমবঙ্গে তৈরি।
+
+**Live site:** https://shakhtar-sankur.github.io/Sekaler-Kolkata/
+
 **Kolkata Time Machine.** Watch Kolkata grow from 1756 to 1912. Old maps of Calcutta are laid over today's city, and a slider moves you through the years.
 
 Surveyors drew Kolkata again and again as it grew from three riverside villages (Sutanuti, Gobindapur and Kalikata) into a great city. These maps sit in archives as flat pictures. This project lines each one up with today's streets, so you can stand on any corner of Kolkata and see what was there before.
@@ -11,6 +15,7 @@ Built in Kolkata, Paschimbanga.
 - Slide from 1756 to today and watch the city fill in around Lal Dighi, the Maidan and the river.
 - Fade the old map in and out to compare it with today's streets.
 - Tap a landmark to read when it was built. Landmarks appear only from the year they were built.
+- Switch the whole page between **বাংলা** and **English**. In Bengali, the landmark names, notes, years and map credits all appear in Bengali. The page remembers your choice, and opens in Bengali if your browser's language is Bengali.
 
 ## The maps
 
@@ -43,7 +48,8 @@ All five maps are public domain and were taken from Wikimedia Commons as 1920-pi
 
 - The base map is from [OpenFreeMap](https://openfreemap.org/), using data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
 - Landmark positions come from OpenStreetMap (ODbL). The one exception is Fort William, whose centre comes from the 1858 survey.
-- The landmark dates and notes in `data/landmarks.geojson` were put together for this project. Corrections are welcome.
+- The landmark dates, notes and Bengali names in `data/landmarks.geojson` were put together for this project. Corrections are welcome.
+- Landmark labels are drawn as ordinary web text rather than by the map's own label engine, which cannot join Bengali letters correctly.
 
 ## Run it yourself
 
