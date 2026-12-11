@@ -48,6 +48,8 @@ All five maps are public domain and were taken from Wikimedia Commons as 1920-pi
 
 - The base map is from [OpenFreeMap](https://openfreemap.org/), using data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
 - Landmark positions come from OpenStreetMap (ODbL). The one exception is Fort William, whose centre comes from the 1858 survey.
+- Landmarks run from the old centre around Lal Dighi up through North Kolkata: Jorasanko Thakurbari, Kumartuli, Swami Vivekananda's house, College Street and Dakshineswar.
+- Three markers, for Sutanuti, Kalikata and Gobindapur (the villages the city grew from), show only the general area, not an exact site.
 - The landmark dates, notes and Bengali names in `data/landmarks.geojson` were put together for this project. Corrections are welcome.
 - Landmark labels are drawn as ordinary web text rather than by the map's own label engine, which cannot join Bengali letters correctly.
 

@@ -57,7 +57,7 @@ const T = {
         fit: (n, e) => `আজকের রাস্তার সঙ্গে ${bnNum(n)}টি চিহ্ন মিলিয়ে বসানো; সাধারণ ত্রুটি ${bnNum(e)} মিটার।` }
 };
 function bnNum(x){ return String(x).replace(/\d/g, d => "০১২৩৪৫৬৭৮৯"[d]); }
-function yearText(y){ return lang === "bn" ? bnNum(String(y).replace(/^before (\d+)$/, "$1-র আগে")) : String(y); }
+function yearText(y){ return lang === "bn" ? bnNum(String(y).replace(/^before (\d+)$/, "$1 সালের আগে").replace(/^c\. (\d+)$/, "আনুমানিক $1")) : String(y); }
 let lang = "en";
 try { lang = localStorage.getItem("sk-lang") || ((navigator.language || "").startsWith("bn") ? "bn" : "en"); } catch (e) {}
 

@@ -408,6 +408,193 @@
     "name_bn": "কলেজ স্কোয়ার (গোলদিঘি)",
     "note_bn": "যে দিঘি ও চত্বর ঘিরে হিন্দু কলেজ ও কলকাতা বিশ্ববিদ্যালয় গড়ে উঠেছে।"
    }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.359049,
+     22.585003
+    ]
+   },
+   "properties": {
+    "name": "Jorasanko Thakurbari",
+    "year": "c. 1785",
+    "note": "The Tagore family home, built in the 1780s; Rabindranath Tagore was born here in 1861.",
+    "name_bn": "জোড়াসাঁকো ঠাকুরবাড়ি",
+    "note_bn": "ঠাকুর পরিবারের বাড়ি, ১৭৮০-র দশকে তৈরি; ১৮৬১ সালে এখানে রবীন্দ্রনাথ ঠাকুরের জন্ম।"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.358982,
+     22.600248
+    ]
+   },
+   "properties": {
+    "name": "Kumartuli",
+    "year": "before 1832",
+    "note": "The potters' quarter, where the city's Durga images are made. Marker on Banamali Sarkar Street, at its heart.",
+    "name_bn": "কুমোরটুলি",
+    "note_bn": "কুমোরদের পাড়া, যেখানে শহরের দুর্গাপ্রতিমা তৈরি হয়। চিহ্নটি এর কেন্দ্রে, বনমালী সরকার স্ট্রিটে।"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.367332,
+     22.586342
+    ]
+   },
+   "properties": {
+    "name": "Swami Vivekananda's ancestral house",
+    "year": "before 1863",
+    "note": "The Datta family home, where Swami Vivekananda was born on 12 January 1863.",
+    "name_bn": "স্বামী বিবেকানন্দের পৈতৃক বাড়ি",
+    "note_bn": "দত্ত পরিবারের বাড়ি, যেখানে ১৮৬৩ সালের ১২ জানুয়ারি স্বামী বিবেকানন্দের জন্ম।"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.357541,
+     22.654855
+    ]
+   },
+   "properties": {
+    "name": "Dakshineswar Kali Temple",
+    "year": "1855",
+    "note": "Built by Rani Rashmoni and opened in 1855; Sri Ramakrishna served here as priest.",
+    "name_bn": "দক্ষিণেশ্বর কালী মন্দির",
+    "note_bn": "রানি রাসমণির তৈরি, ১৮৫৫ সালে প্রতিষ্ঠিত; শ্রীরামকৃষ্ণ এখানে পুরোহিত ছিলেন।"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.382984,
+     22.605695
+    ]
+   },
+   "properties": {
+    "name": "Pareshnath Jain Temple",
+    "year": "1867",
+    "note": "Jain temple built in 1867 by Rai Badridas Bahadur.",
+    "name_bn": "পরেশনাথ জৈন মন্দির",
+    "note_bn": "১৮৬৭ সালে রায় বদ্রিদাস বাহাদুরের তৈরি জৈন মন্দির।"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.363891,
+     22.576097
+    ]
+   },
+   "properties": {
+    "name": "Indian Coffee House",
+    "year": "1942",
+    "note": "The College Street coffee house in Albert Hall, open since 1942; a meeting place for generations of writers and students.",
+    "name_bn": "কফি হাউস",
+    "note_bn": "অ্যালবার্ট হলে কলেজ স্ট্রিটের কফি হাউস, ১৯৪২ থেকে চালু; প্রজন্মের পর প্রজন্ম লেখক ও ছাত্রছাত্রীদের আড্ডার জায়গা।"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.363326,
+     22.576504
+    ]
+   },
+   "properties": {
+    "name": "Presidency College (main building)",
+    "year": "1874",
+    "note": "Built in 1874 for the college that grew out of Hindu College (1817); now Presidency University.",
+    "name_bn": "প্রেসিডেন্সি কলেজ (মূল ভবন)",
+    "note_bn": "হিন্দু কলেজ (১৮১৭) থেকে গড়ে ওঠা কলেজের জন্য ১৮৭৪ সালে তৈরি; এখন প্রেসিডেন্সি বিশ্ববিদ্যালয়।"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.361436,
+     22.572224
+    ]
+   },
+   "properties": {
+    "name": "Medical College",
+    "year": "1835",
+    "note": "Founded in 1835, one of the first colleges of modern medicine in Asia.",
+    "name_bn": "মেডিক্যাল কলেজ",
+    "note_bn": "১৮৩৫ সালে প্রতিষ্ঠিত, এশিয়ায় আধুনিক চিকিৎসাবিদ্যার প্রথম দিকের কলেজগুলির একটি।"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.357,
+     22.593
+    ]
+   },
+   "properties": {
+    "name": "Sutanuti (approximate area)",
+    "year": "before 1690",
+    "note": "One of the three villages the city grew from; Job Charnock settled here in 1690. The marker shows the general area only.",
+    "name_bn": "সুতানুটি (আনুমানিক এলাকা)",
+    "note_bn": "যে তিনটি গ্রাম থেকে শহর গড়ে উঠেছে তার একটি; ১৬৯০ সালে জব চার্নক এখানে বসতি করেন। চিহ্নটি শুধু মোটামুটি এলাকা দেখায়।"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.356,
+     22.569
+    ]
+   },
+   "properties": {
+    "name": "Kalikata (approximate area)",
+    "year": "before 1690",
+    "note": "The middle village, which gave the city its name. The marker shows the general area only.",
+    "name_bn": "কলিকাতা (আনুমানিক এলাকা)",
+    "note_bn": "মাঝের গ্রাম, যার নাম থেকে শহরের নাম। চিহ্নটি শুধু মোটামুটি এলাকা দেখায়।"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.3405,
+     22.5545
+    ]
+   },
+   "properties": {
+    "name": "Gobindapur (approximate area)",
+    "year": "before 1690",
+    "note": "The southern village, cleared after 1757 to build the new Fort William. The marker shows the general area only.",
+    "name_bn": "গোবিন্দপুর (আনুমানিক এলাকা)",
+    "note_bn": "দক্ষিণের গ্রাম, ১৭৫৭-র পরে নতুন ফোর্ট উইলিয়াম তৈরির জন্য সরিয়ে দেওয়া হয়। চিহ্নটি শুধু মোটামুটি এলাকা দেখায়।"
+   }
   }
  ]
 }
